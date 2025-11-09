@@ -1,0 +1,10 @@
+# Archives and temp
+*.tar
+*.tar.gz
+*.zip
+*.log
+.DS_Store
+
+# Backups created during demos
+backup/
+backup-*/
